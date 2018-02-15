@@ -42,6 +42,16 @@ Et à chaque fois, la comparaison va porter (jusqu&#39;à ce que ça marche) sur
 
 Sur la recherche par n° commercial (CD/DVD) et par ISSN, il n&#39;y a pas de contrôle pour le moment
 
+###2.a Cas particulier des ISBN : alignement sur les ISBN "convertis"
+
+* Le programme cherche d'abord dans le catalogue BnF l'ISBN tel que mis dans la colonne ISBN (nettoyé de ses "imperfections : lettres, ponctuations, etc.". S'il y a plusieurs ISBN, il ne prendra que le premier)
+* S'il ne le trouve pas, il converti l'ISBN13 en ISBN10 (si l'ISBN commence par 978) ou l'inverse
+* S'il ne le trouve pas, il va interroger le Sudoc sur l'ISBN initial comme sur l'ISBN converti. Il peut alors le trouver dans le Sudoc, soit parce que le Sudoc signale un document absent des collections de la BnF, soit parce que le Sudoc a connaissance d'un ISBN de réimpression différent de celui déposé à la BnF au titre du Dépôt légal. Et dans ce second cas, il y a des chances pour que la notice Sudoc signalé le FRBNF correspond : auquel cas l'algorithme remonte à l'ARK de cette notice BnF.
+
+Conséquence importante : la notice BnF alignée est la bonne, mais contient un ISBN différent du vôtre. Cela peut être gênant si vous récupérerez ensuite la notice BnF sans protéger la zone locale contenant votre ISBN correspondant à l'exemplaire présent dans vos collections.
+
+Ces cas sont signalés dans la colonne "Méthode d'alignement" du fichier de résultats en sortie
+
 ## 4. Alignement par Titre-Auteur-Date
 
 Selon la manière dont sont renseignées ces colonnes, le programme sera plus ou moins fiable. Il est capable de lancer une requête sur Titre seul (si Auteur et date ne sont pas renseignées). C&#39;est assez risqué !
