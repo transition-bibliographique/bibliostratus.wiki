@@ -42,7 +42,7 @@ Et à chaque fois, la comparaison va porter (jusqu&#39;à ce que ça marche) sur
 
 Sur la recherche par n° commercial (CD/DVD) et par ISSN, il n&#39;y a pas de contrôle pour le moment
 
-###2.a Cas particulier des ISBN : alignement sur les ISBN "convertis"
+### 2.a Cas particulier des ISBN : alignement sur les ISBN "convertis"
 
 * Le programme cherche d'abord dans le catalogue BnF l'ISBN tel que mis dans la colonne ISBN (nettoyé de ses "imperfections : lettres, ponctuations, etc.". S'il y a plusieurs ISBN, il ne prendra que le premier)
 * S'il ne le trouve pas, il converti l'ISBN13 en ISBN10 (si l'ISBN commence par 978) ou l'inverse
