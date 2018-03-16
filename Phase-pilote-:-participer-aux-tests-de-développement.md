@@ -1,6 +1,5 @@
-_**[Le mode d'emploi ci-dessous sera caduque dès lors que le programme sera diffusé en version compilée, en tant que fichier *.exe]**_
 
-Pour pouvoir tester le programme avant qu'il soit "mis en production" (c'est-à-dire diffusé sous forme de logiciel), il faut disposer d'un ordinateur avec deux choses :
+Pour pouvoir tester le programme sans utiliser la version compilée (c'est-à-dire diffusée sous forme de logiciel), il faut disposer d'un ordinateur avec deux choses :
 1. le langage Python en version 3 (3.5 ou 3.6) : par exemple avec la [distribution Anaconda](https://www.anaconda.com/download/) et y ajouter un peu de configuration
 2. la possibilité de mettre à jour systématiquement l'ensemble des fichiers qui constituent le code du programme : avec [Github Desktop](https://desktop.github.com/), par exemple, en se raccrochant au projet transbiblio.
 
