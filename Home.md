@@ -1,6 +1,6 @@
 # Bibliostratus : Stratégie d'alignement d'URIs pour la Transition bibliographique
 
-**[Télécharger Bibliostratus](https://github.com/Transition-bibliographique/bibliostratus/tree/master/bin)**
+**[Télécharger et installer Bibliostratus](https://github.com/Transition-bibliographique/bibliostratus/tree/master/bin)**
 
 Cet espace sert à diffuser un logiciel (et son code source) ainsi que la documentation pour l'utiliser, composé de 3 briques supposant le besoin suivant :
 1. A partir d'un fichier iso2709 (export d'un catalogue de bibliothèque) en Unimarc, constitution d'autant de fichiers tabulés qu'il y a de types de documents (fichier [marc2tables](https://github.com/Transition-bibliographique/bibliostratus/blob/master/marc2tables.py))
