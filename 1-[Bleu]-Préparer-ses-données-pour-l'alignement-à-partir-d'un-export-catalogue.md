@@ -1,4 +1,4 @@
-**Ce module est conçu comme une aide à la préparation des données [pour le module d'alignement](https://github.comhttps://github.com/Transition-bibliographique/alignements-donnees-bnf/wiki/2-%5BBlanc%5D-:-alignement-des-donn%C3%A9es-bibliographiques-avec-la-BnF).**
+**Ce module est conçu comme une aide à la préparation des données [pour le module d'alignement](hhttps://github.com/Transition-bibliographique/bibliostratus/wiki/2-%5BBlanc%5D-:-alignement-des-donn%C3%A9es-bibliographiques-avec-la-BnF).**
 
 Dans le module d'alignement, les données attendues sont différentes selon le type de notice (bibliographique / autorité) et selon le type de document.
 
@@ -28,7 +28,7 @@ Plusieurs options sont proposées :
 * **Format de fichier** : iso2709 / XML. Dans les deux cas, il faut un fichier Marc, mais qui peut être encodé différemment. Généralement, les SIGB permettent d'exporter de l'iso2709. La grande difficulté va être d'obtenir le bon encodage (UTF-8 sans BOM). Si vous rencontrez des problèmes à ce sujet : voyez plus bas
 * **Type de notices : bibliographiques / autorités**. Le module d'alignement se décompose en deux : alignement sur les notices bibliographiques de la BnF (ou à défaut sur celles du Sudoc), ou alignement sur les notices d'autorité (ou à défaut sur la base isni.org). Votre fichier en entrée peut donc être l'extraction Unimarc de notices bibliographiques ou de notices d'autorité. Si parmi ces autorités il y a autre chose que des personnes physiques (des mots matières, par exemple, ou des noms géographiques), ces notices seront mises dans un fichier à part, et le module d'alignement Autorités ne fonctionnera pas pour lui.
 
-* **Identifiant des fichiers en sortie** : permet de définir un préfixe pour les différents tableaux qui seront produits par ce module bleu. **Tous les fichiers en sortie seront déposés dans le répertoire de travail alignement-donnees-bnf où se trouve le programme**
+* **Identifiant des fichiers en sortie** : permet de définir un préfixe pour les différents tableaux qui seront produits par ce module bleu. **Tous les fichiers en sortie seront déposés dans le répertoire de travail bibliostratus où se trouve le programme**
 
 ## Un problème d'encodage ? Passez en XML avec MarcEdit
 
