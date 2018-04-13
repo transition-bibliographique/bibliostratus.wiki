@@ -1,5 +1,5 @@
-![Formulaire d'alignement des données avec la BnF](https://raw.githubusercontent.com/Transition-bibliographique/alignements-donnees-bnf/master/img/noticesbib2arkBnF_form.png)
-(fichier Python correspondant [noticesbib2arkBnF](https://github.com/Transition-bibliographique/alignements-donnees-bnf/blob/master/noticesbib2arkBnF.py))
+![Formulaire d'alignement des données avec la BnF](https://raw.githubusercontent.com/Transition-bibliographique/bibliostratus/master/img/noticesbib2arkBnF_form.png)
+(fichier Python correspondant [noticesbib2arkBnF](https://github.com/Transition-bibliographique/bibliostratus/blob/master/noticesbib2arkBnF.py))
 
 **Ce formulaire prend en entrée un fichier tabulé contenant des informations bibliographiques**, généralement :
 * des identifiants (ARK BnF, FRBNF, ISBN, EAN, etc)
