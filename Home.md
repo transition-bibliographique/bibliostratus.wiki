@@ -1,4 +1,4 @@
-# Bibliostratus : Stratégie d'alignement d'URIs pour la Transition bibliographique
+# Bibliostratus : **Str**atégie d'**a**lignemen**t** d'**U**RI**s** pour la Transition bibliographique
 
 **[Télécharger et installer Bibliostratus](https://github.com/Transition-bibliographique/bibliostratus/tree/master/bin)**
 
