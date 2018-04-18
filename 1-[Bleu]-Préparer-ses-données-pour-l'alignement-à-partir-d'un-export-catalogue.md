@@ -30,6 +30,20 @@ Plusieurs options sont proposées :
 
 * **Identifiant des fichiers en sortie** : permet de définir un préfixe pour les différents tableaux qui seront produits par ce module bleu. **Tous les fichiers en sortie seront déposés dans le répertoire de travail bibliostratus où se trouve le programme**
 
+## L'encodage des fichiers en entrée
+
+Les logiciels sont conçus pour nous afficher "correctement" les textes qu'ils stockent. Mais il existe plusieurs manières (encodages) poru "stocker" la même information. Notamment les diacritiques (accents, cédilles, etc.) et les caractères spéciaux et non latins.
+
+Les SIGB exportent des fichiers de notices Marc au format iso2709, mais selon plusieurs encodages possibles. Les plus fréquents, pour les exports SIGB, sont iso-8859-1 et UTF-8. Mais ceci n'est pas une garantie.
+Par ailleurs, il peut y avoir dans les SIGB des caractères non conformes sans qu'on s'en aperçoive, si bien qu'un export en UTF-8 comportera quelques notices ayant des problèmes d'encodage, suite par exemple à un copier-coller fait sur internet.
+
+Bref, c'est très complexe et il n'est (pour l'instant ?) pas envisageable d'arriver à envisager dans le logiciel tous les cas de figure.
+
+Le plus simple est d'obtenir un export "garanti UTF-8". Sinon, vous pouvez tester à tour de rôle les 2 options "iso2709 encodage UTF-8" et "iso2709 encodage ISO-8859-1" pour voir s'il y en a un des deux qui traite votre fichier correctement.
+
+Si ce n'est pas le cas, le plus simple est encore de convertir votre fichier iso2709 en fichier XML (cf. ci-dessous) en demandant spécifiquement du XML encodé en UTF-8. Ainsi vous pourrez revenir sur Bibliostratus en choisissant le format "XML en UTF-8".
+
+
 ## Un problème d'encodage ? Passez en XML avec MarcEdit
 
 Le programme n'accepte en entrée que de l'UTF-8 sans BOM (c'est-à-dire sans information invisible en en-tête précisant cet encodage).
