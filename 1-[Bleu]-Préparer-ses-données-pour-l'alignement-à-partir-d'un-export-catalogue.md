@@ -1,3 +1,11 @@
+* [Présentation](#presentation)
+* [Les options du module bleu](#les-options-du-module-bleu)
+* [L'encodage des fichiers en entrée](#lencodage-des-fichiers-en-entr%C3%A9e)
+* [Comment connaître l'encodage de mon fichier iso2709 ?](#comment-conna%C3%AEtre-lencodage-de-mon-fichier-iso2709-)
+* [Un problème d'encodage ? Passez en XML avec MarcEdit](#un-probl%C3%A8me-dencodage--passez-en-xml-avec-marcedit)
+
+## Présentation
+
 **Ce module est conçu comme une aide à la préparation des données [pour le module d'alignement](hhttps://github.com/Transition-bibliographique/bibliostratus/wiki/2-%5BBlanc%5D-:-alignement-des-donn%C3%A9es-bibliographiques-avec-la-BnF).**
 
 Dans le module d'alignement, les données attendues sont différentes selon le type de notice (bibliographique / autorité) et selon le type de document.
