@@ -43,6 +43,21 @@ Le plus simple est d'obtenir un export "garanti UTF-8". Sinon, vous pouvez teste
 
 Si ce n'est pas le cas, le plus simple est encore de convertir votre fichier iso2709 en fichier XML (cf. ci-dessous) en demandant spécifiquement du XML encodé en UTF-8. Ainsi vous pourrez revenir sur Bibliostratus en choisissant le format "XML en UTF-8".
 
+### Comment connaître l'encodage de mon fichier iso2709 ?
+
+Logiquement, le SIGB qui a fourni l'export doit documenter cet encodage (voire vous laisser le choix -> choisissez UTF-8). Mais si vous l'ignorez ou si vous n'avez que des messages d'erreur : voici comment vérifier l'encodage :
+
+* Ouvrez-le avec [Notepad++](https://notepad-plus-plus.org/fr/) (existe aussi en [version portable, installable sans droits d'administration](https://portableapps.com/apps/development/notepadpp_portable))
+* Regardez si les accents (par exemple : "Texte imprimé" ou "Texte imprimÃ©") s'affichent correctement
+* Ouvrez le menu haut : "Encodage" : vous y trouvez l'encodage que Notepad++ a retenu.
+* Soit l'affichage des accents est correct, et vous savez quel est l'encodage de votre fichier
+* Soit les accents s'affichent mal, et il vous faut tester plusieurs autres encodages (n'utilisez pas "convertir en XXX" mais "encoder en XXX")
+![Notepad++ - Menu Encodage](https://raw.githubusercontent.com/Transition-bibliographique/bibliostratus/master/img/notepadplusplus_menu_encodage.png)
+_L'encodage iso-8859-1 (assez fréquent) est sous Encodage > Codage de caractères > Langues d'Europe occidentale_
+
+Soit l'encodage identifié est compatible avec Bibliostratus (donc : UTF-8 ou ISO-8859-1) et vous pouvez choisir la bonne option en entrée
+
+Soit c'est un autre encodage : en ce cas, passez en XML UTF-8 avec MarcEdit, en précisant le bon encodage en entrée lors de la conversion
 
 ## Un problème d'encodage ? Passez en XML avec MarcEdit
 
