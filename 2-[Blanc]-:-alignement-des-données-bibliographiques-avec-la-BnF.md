@@ -33,3 +33,7 @@ Selon l'option retenue (donc selon le type de document à aligner), le logiciel 
 * S'il y en a moins, Bibliostratus va afficher un messager d'erreur.
 
 De manière générale, si vous avez généré vous-mêmes vos tableaux, sans passer par le module 1, vérifiez bien dans un logiciel de type Excel ou LibreOffice Calc, que les colonnes du fichier en entrée sont bien celles attendues par Bibliostratus.
+
+# Exploiter les rapports 
+
+[Voir la page spécifique](https://github.com/Transition-bibliographique/bibliostratus/wiki/2-%5BBlanc%5D-:-Exploiter-les-rapports-d'alignement)
