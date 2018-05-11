@@ -18,7 +18,7 @@
 
 # Problèmes les plus fréquents
 
-## Erreur d'encocage dans le fichier en entrée
+## Erreur d'encodage dans le fichier en entrée
 
 Le logiciel attend un fichier tabulé, encodé en UTF-8 sans BOM. Si un message d'erreur vous indique que ce n'est pas le cas, vous pouvez par exemple utiliser [le logiciel Notepad++](https://notepad-plus-plus.org/fr/) ([existe aussi en version portable pour Windows](https://portableapps.com/apps/development/notepadpp_portable)) :
 1. ouvrir le fichier avec Notepad++
