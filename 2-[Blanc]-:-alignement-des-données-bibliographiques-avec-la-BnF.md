@@ -15,3 +15,21 @@
 1. un ou plusieurs fichiers proposant un alignement entre notices en entrée et notices BnF
 2. un rapport statistique
 3. un rapport explicitant, pour chaque notice, sur quelle source d'information (ISBN, Titre/Auteur/Date) il s'est appuyé pour trouver l'ARK
+
+# Problèmes les plus fréquents
+
+## Erreur d'encocage dans le fichier en entrée
+
+Le logiciel attend un fichier tabulé, encodé en UTF-8 sans BOM. Si un message d'erreur vous indique que ce n'est pas le cas, vous pouvez par exemple utiliser [le logiciel Notepad++](https://notepad-plus-plus.org/fr/) ([existe aussi en version portable pour Windows](https://portableapps.com/apps/development/notepadpp_portable)) :
+1. ouvrir le fichier avec Notepad++
+2. aller dans le menu Encodage
+3. Choisir "Convertir en UTF-8"
+
+## Colonnes mal formées
+
+Selon l'option retenue (donc selon le type de document à aligner), le logiciel attend certaines colonnes.
+
+* S'il y en a au moins le même nombre que de colonnes attendues, Bibliostratus ne verra pas qu'elles ne sont pas conformes : il ira chercher l'ISBN dans la colonne 4 (par exemple), même si vous y avez mis par erreur des titres...
+* S'il y en a moins, Bibliostratus va afficher un messager d'erreur.
+
+De manière générale, si vous avez généré vous-mêmes vos tableaux, sans passer par le module 1, vérifiez bien dans un logiciel de type Excel ou LibreOffice Calc, que les colonnes du fichier en entrée sont bien celles attendues par Bibliostratus.
