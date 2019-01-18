@@ -11,3 +11,8 @@ Ce logiciel est principalement conçu pour les bibliothèques municipales qui so
 Il prévoit donc un certain processus de traitement (cf. ci-dessous). Mais par ailleurs rien n'empêche d'utiliser ses fonctionnalités pour des projets distincts.
 
 ![Schéma d'alignement et de récupération des notices BnF à partir d'un catalogue de bibliothèque](https://raw.githubusercontent.com/Transition-bibliographique/bibliostratus/master/img/processus_transbiblio.png)
+
+# Documentation technique
+
+* [Documentation sur les mécanismes des algorithmes](https://github.com/Transition-bibliographique/bibliostratus/blob/master/doc/BiblioStratus%20-%20documentation%20technique.docx)
+* [Mémo à destination des DSI](https://github.com/Transition-bibliographique/bibliostratus/blob/master/doc/Memo_Bibliostratus%20_%20DSI.pdf)
