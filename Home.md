@@ -3,9 +3,9 @@
 **[Télécharger et installer Bibliostratus](https://github.com/Transition-bibliographique/bibliostratus/tree/master/bin)**
 
 Cet espace sert à diffuser un logiciel (et son code source) ainsi que la documentation pour l'utiliser, composé de 3 briques supposant le besoin suivant :
-1. A partir d'un fichier iso2709 (export d'un catalogue de bibliothèque) en Unimarc, constitution d'autant de fichiers tabulés qu'il y a de types de documents (fichier [marc2tables](https://github.com/Transition-bibliographique/bibliostratus/blob/master/marc2tables.py))
-2. A partir d'un fichier tabulé de notices bibliographiques, opération d'alignement avec les notices de la BnF (fichier [noticesbib2arkBnF](https://github.com/Transition-bibliographique/bibliostratus/blob/master/noticesbib2arkBnF.py))
-3. A partir d'une liste d'ARK BnF, extraction des notices biblio, et au besoin des notices d'autorité liées  (fichier [ark2records](https://github.com/Transition-bibliographique/bibliostratus/blob/master/ark2records.py))
+1. A partir d'un fichier iso2709 (export d'un catalogue de bibliothèque) en Unimarc, constitution d'autant de fichiers tabulés qu'il y a de types de documents (module bleu "marc2tables")
+2. A partir d'un fichier tabulé de notices bibliographiques, opération d'alignement avec les notices de la BnF (module blan "noticesbib2ark")
+3. A partir d'une liste d'ARK BnF, extraction des notices biblio, et au besoin des notices d'autorité liées  (module rouge "ark2records")
 
 Ce logiciel est principalement conçu pour les bibliothèques municipales qui souhaitent récupérer les données de la BnF, pour enrichir leur catalogue.
 Il prévoit donc un certain processus de traitement (cf. ci-dessous). Mais par ailleurs rien n'empêche d'utiliser ses fonctionnalités pour des projets distincts.
