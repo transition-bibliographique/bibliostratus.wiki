@@ -15,6 +15,8 @@ Pour avoir la liste des paramètres disponibles pour une des actions :
 
 `python bibliostratus-cli.py --action bib2id`
 
+Chaque `action`a un seul paramètre obligatoire (le fichier en entrée) : **--file**. Les autres sont facultatifs : les valeurs par défaut sont celles visibles sur les formulaires.
+
 ## bib2id
 
 (utilisant les valeurs par défaut pour plusieurs arguments)
