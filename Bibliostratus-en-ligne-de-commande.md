@@ -5,6 +5,14 @@ dans leur ordre d'apparition sur le formulaire
 
 On peut rajouter le repertoire de destination comme dernier argument. Il faut alors le faire preceder de "--"
 
+## Aide en ligne
+
+Pour avoir la liste des actions possibles : on lance le script **bibliostratus-cli.py** à vide
+`python bibliostratus-cli.py`
+
+Pour avoir la liste des paramètres disponibles pour une des actions :
+`python bibliostratus-cli.py --action bib2id`
+
 ## bib2id
 
 (utilisant les valeurs par défaut pour plusieurs arguments)
